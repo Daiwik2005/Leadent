@@ -198,7 +198,6 @@ Leadent addresses this by:
 **Daiwik Palavarapu**
 
 - GitHub: https://github.com/Daiwik2005
-- LinkedIn: https://linkedin.com/in/your-profile
 
 ---
 
